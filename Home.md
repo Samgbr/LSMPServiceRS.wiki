@@ -1,3 +1,4 @@
+## Welcome
 Welcome to Lake Shore Market Place E-Commerce Web Service Application wiki page. This project is initiated as a course fulfillment of the course COMP 433 Web Service Programming at Loyola University Chicago.
 # Main Aim
 + To implement REST web service application similar to Amazon E-Commerce application.
