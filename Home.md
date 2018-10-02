@@ -4,14 +4,14 @@ Welcome to Lake Shore Market Place E-Commerce Web Service Application wiki page.
 # Main Functionalities
 + Search Product that are for sale on the store
 + Check for Product Availability before order processing
-+ Signup Customers
-+ Accept Customer Orders and Payment Information using PayPal
-+ Process Customer Orders and Pickup Locations
-# Detail Implementation to be stated later
-+ Schema Design and Operational Model
++ Signup Shoppers and Partners
++ Accept Shopper Orders and Payment Information using PayPal
++ Process Shopper Orders and Pickup Locations
+# Detail Implementation (See the detail implementation page)
++ Schema Database Design, Data Definition Language script and Operational Model (please refer to the ReadMe file)
 + Tools/Framework Used
 + Language Used
 + API Used
 + Database Used
 + REST
-+ Deployment
++ Deployment(AWS)
