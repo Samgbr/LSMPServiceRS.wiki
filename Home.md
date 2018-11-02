@@ -8,7 +8,7 @@ Welcome to Lake Shore Market Place E-Commerce Web Service Application wiki page.
 + Accept Shopper Orders and Payment Information using PayPal
 + Process Shopper Orders and Pickup Locations
 # Detail Implementation
- (See the detail implementation page)
+ [See the detail implementation page](https://github.com/Samgbr/LSMPServiceRS/wiki/Detail-implementation)
 + Schema Database Design, Data Definition Language script and Operational Model (please refer to the ReadMe file)
 + Tools/Framework Used
 + Language Used
