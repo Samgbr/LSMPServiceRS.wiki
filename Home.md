@@ -10,9 +10,7 @@ Welcome to Lake Shore Market Place E-Commerce Web Service Application wiki page.
 # Detail Implementation
  [See the detail implementation page](https://github.com/Samgbr/LSMPServiceRS/wiki/Detail-implementation)
 + Schema Database Design, Data Definition Language script and Operational Model (please refer to the ReadMe file)
-+ Tools/Framework Used
-+ Language Used
-+ API Used
-+ Database Used
-+ REST
-+ Deployment(AWS)
++ Tools/Framework Used - Apache CXF 3.2.6, JaxRS, Tomcat 9.0, Jacksonjson JAR, Mysql Connector and Eclipse
++ Language Used - Java and JavaScript
++ Database Used - AWS RDS DB
++ Deployment - AWS
