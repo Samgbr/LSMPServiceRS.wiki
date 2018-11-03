@@ -14,4 +14,4 @@ Welcome to Lake Shore Market Place E-Commerce Web Service Application wiki page.
 + Database Used - AWS RDS DB
 + Deployment - AWS
 
-[See the detail implementation page](https://github.com/Samgbr/LSMPServiceRS/wiki/Detail-implementation)
+[Overview](https://github.com/Samgbr/LSMPServiceRS/wiki/Detail-implementation)
