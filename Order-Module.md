@@ -10,4 +10,4 @@ Each product sold in the marketplace has a order detail that holds, order detail
 ### Order Status Package
 To track each order we have come up with some parameters, such as when the order is picked, packed, delivered to pickup location, delivered and its delivery location. For order cancellation refund used. On the domain layer , used InProcess, Complete, and Cancel model classes that all these classes extend from order class. From these classes, all respective representation and request classes are used in the representation package. Order status is related to the order package with a particular order id and one order has details handled by the order detail package.
 
-[Partner Module]()  
+[Partner Module](https://github.com/Samgbr/LSMPServiceRS/wiki/Partner-Module)  
