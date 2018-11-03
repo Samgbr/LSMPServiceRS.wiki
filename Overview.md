@@ -10,5 +10,3 @@ All these four layers communicated top-to-bottom as well as bottom-to-top approa
 + [Product Review Module](https://github.com/Samgbr/LSMPServiceRS/wiki/Product-Review-Module)
 + [Order Module](https://github.com/Samgbr/LSMPServiceRS/wiki/Order-Module)
 + [Partner Module](https://github.com/Samgbr/LSMPServiceRS/wiki/Partner-Module)
-
-Later for each module we will include detail documentation on how it is implemented.
