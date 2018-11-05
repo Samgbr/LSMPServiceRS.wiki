@@ -1,8 +1,8 @@
 # Order Endpoints
 - GET Order by orderID URI: http://localhost:8082/Order/orderservice/order/'orderID'
 - POST and PUT Order URI: http://localhost:8082/Order/orderservice/order
-  Body:
-```<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+```Body
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <orderRequest>
     <orderID>OR88964</orderID>
     <profileID>SH45452</profileID>
