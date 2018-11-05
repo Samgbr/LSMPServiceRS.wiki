@@ -23,3 +23,6 @@
 </orderRequest>
 ```
 - DELETE Order URI: http://localhost:8082/Order/orderservice/order/{orderID}
+
+# Customer Endpoints
+- GET Customer URI: 
