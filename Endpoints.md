@@ -1,5 +1,5 @@
 # Order Endpoints
-- GET Order by orderID URI: http://localhost:8082/Order/orderservice/order/'orderID'
+- GET Order by orderID URI: http://localhost:8082/Order/orderservice/order/{orderID}
 - POST and PUT Order URI: http://localhost:8082/Order/orderservice/order
 ```Body
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -22,4 +22,4 @@
     </orderDetails>
 </orderRequest>
 ```
-- DELETE Order URI: http://localhost:8082/Order/orderservice/order/'orderID'
+- DELETE Order URI: http://localhost:8082/Order/orderservice/order/{orderID}
