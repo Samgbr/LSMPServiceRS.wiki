@@ -21,4 +21,5 @@ For the above partner service classes representation and request classes created
 All partner module activity classes declared. For partner address, phone and billing activities, we have already created  methods inside customer data access layer for both customer and partner. And in this module we declared the customer manager class to access these CRUD partner methods.
 
 [Endpoints](https://github.com/Samgbr/LSMPServiceRS/wiki/Endpoints)
+
 [Home](https://github.com/Samgbr/LSMPServiceRS/wiki)
