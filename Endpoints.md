@@ -1,4 +1,4 @@
-# Order Endpoints
+## Order Endpoints
 - GET Order by orderID URI: http://localhost:8082/Order/orderservice/order/{orderID}
 - POST and PUT Order URI: http://localhost:8082/Order/orderservice/order
 ```Body
@@ -24,7 +24,7 @@
 ```
 - DELETE Order URI: http://localhost:8082/Order/orderservice/order/{orderID}
 
-# Customer Endpoints
+## Customer Endpoints
 - GET All Customer Profile URI: http://localhost:8082/Customer/shopperservice/shoppers
 - GET a Customer Profile URI: http://localhost:8082/Customer/shopperservice/shopper/{profileID}
 - POST and PUT Customer Profile URI: http://localhost:8082/Customer/shopperservice/shopper
@@ -59,3 +59,54 @@
 </customerRequest>
 ```
 - DELETE Customer Profile URI: http://localhost:8082/Customer/shopperservice/shopper/{profileID}
+
+## Partner Endpoint
+- GET All Partner Profile URI: http://localhost:8082/Partner/partnerservice/partners
+- GET Partner Profile URI: http://localhost:8082/Partner/partnerservice/partner/{profileID}
+- PUT and POST URI: http://localhost:8082/Partner/partnerservice/partner
+```
+<partnerRequest>
+    	<profileID>PA45453</profileID>
+        <loginID>per34</loginID>
+        <firstName>Uddff</firstName>
+        <middleName>ioip</middleName>
+        <lastName>Papap</lastName>
+        <email>rerere@gmail.com</email>
+        <password>UUUeee</password>
+        <sellerLevel>Level 2</sellerLevel>
+        <sellerName>ZXSD CO.</sellerName>
+        <addresses>
+            <addressID>AD78988</addressID>
+            <city>New Jeresy</city>
+            <partnerProfileID>PA45453</partnerProfileID>
+            <state>NJ</state>
+            <street>Clark st.</street>
+            <zipcode>60500</zipcode>
+        </addresses>
+        <addresses>
+            <addressID>AD78989</addressID>
+            <city>Librty Ville</city>
+            <partnerProfileID>PA45453</partnerProfileID>
+            <state>IL</state>
+            <street>Parkway st.</street>
+            <zipcode>60670</zipcode>
+        </addresses>
+        <phones>
+            <phoneID>PH78987</phoneID>
+            <phoneNumber>3127889900</phoneNumber>
+            <type>mobile</type>
+            <partnerProfileID>PA45453</partnerProfileID>
+        </phones>
+        <billingsInfo>
+            <billID>BI78988</billID>
+            <creditCardNumber>2875565644481417</creditCardNumber>
+            <cvv>732</cvv>
+            <expiryMonth>10</expiryMonth>
+            <expiryYear>19</expiryYear>
+            <partnerProfileID>PA45453</partnerProfileID>
+        </billingsInfo>
+    </partnerRequest>
+```
+- DELETE Partner Profile URI: http://localhost:8082/Partner/partnerservice/partner/{profileID}
+
+## Product Review Endpoints
