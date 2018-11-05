@@ -22,4 +22,4 @@
     </orderDetails>
 </orderRequest>
 ```
-- DELETE Order URI: http://localhost:8082/Order/orderservice/order/OR88964
+- DELETE Order URI: http://localhost:8082/Order/orderservice/order/'orderID'
