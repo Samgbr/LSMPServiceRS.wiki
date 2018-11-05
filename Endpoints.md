@@ -110,3 +110,17 @@
 - DELETE Partner Profile URI: http://localhost:8082/Partner/partnerservice/partner/{profileID}
 
 ## Product Review Endpoints
+- GET Product Review by ProductID and ProfileID URI: http://localhost:8082/ProductReview/productreviewservice/productreview/{productID}/{profileID}
+- GET All Product Reviews URI: http://localhost:8082/ProductReview/productreviewservice/productreviews
+- PUT and POST Product Review URI: http://localhost:8082/ProductReview/productreviewservice/productreview
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<productReviewRequest>
+	<productReviewID>PR50002</productReviewID>
+	<productID>BO45457</productID>
+	<profileID>SH45452</profileID>
+	<review>This is a bad thing new</review>
+	<rating>2.98</rating>
+</productReviewRequest>
+```
+- DELETE Product Review URI: http://localhost:8082/ProductReview/productreviewservice/productreview/{productReviewID}
