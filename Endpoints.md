@@ -164,4 +164,23 @@ All Partner products are also added here. Check the XML file below, it has partn
 - DELETE Book URI: http://localhost:8082/BookProduct/bookservice/book/{productID}
 
 ### Smartphone Endpoints
-- GET Smartphone URI: 
+- GET Smartphone URI: http://localhost:8082/SmartphoneProduct/smartphoneservice/smartphone/{productID}
+- GET All Smartphone URI: http://localhost:8082/SmartphoneProduct/smartphoneservice/smartphones
+- POST and PUT Smartphone URI: http://localhost:8082/SmartphoneProduct/smartphoneservice/smartphone
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<smartphoneRequest>
+	<productID>SP45461</productID>
+    <purchasePrice>799.99</purchasePrice>
+    <sellingPrice>899.79</sellingPrice>
+    <displayInch>4.5 Inch</displayInch>
+    <brand>Android</brand>
+    <ramSize>4GB</ramSize>
+    <os>ASUS</os>
+    <storageSize>64GB</storageSize>
+    <partnerID>PA95687</partnerID>
+</smartphoneRequest>
+```
+- DELETE Smartphone URI: http://localhost:8082/SmartphoneProduct/smartphoneservice/smartphone/{productID}
+
+[Home](https://github.com/Samgbr/LSMPServiceRS/wiki)
