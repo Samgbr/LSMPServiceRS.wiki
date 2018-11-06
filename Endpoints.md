@@ -124,3 +124,23 @@
 </productReviewRequest>
 ```
 - DELETE Product Review URI: http://localhost:8082/ProductReview/productreviewservice/productreview/{productReviewID}
+
+## Product Inventory Endpoints
+- GET Product Inventory URI: http://localhost:8082/ProductInventory/productinventoryservice/productinventory/{productID}
+- PUT and POST Product Inventory URI: http://localhost:8082/ProductInventory/productinventoryservice/productinventory
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<productInventoryRequest>
+    <inventoryID>IN78982</inventoryID>
+    <qtyOnHandMap>
+        <entry>
+            <key>BO45459</key>
+            <value>10.0</value>
+        </entry>
+    </qtyOnHandMap>
+</productInventoryRequest>
+```
+- DELETE Product Inventory URI: http://localhost:8082/ProductInventory/productinventoryservice/productinventory/{productID}
+
+## Product Endpoints
+- GET Book URI: 
