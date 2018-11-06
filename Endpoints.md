@@ -143,4 +143,24 @@
 - DELETE Product Inventory URI: http://localhost:8082/ProductInventory/productinventoryservice/productinventory/{productID}
 
 ## Product Endpoints
-- GET Book URI: 
+### Book Endpoints
+- GET Book URI: http://localhost:8082/BookProduct/bookservice/book/{productID}
+- GET All Books URI: http://localhost:8082/BookProduct/bookservice/books
+- POST and PUT URI: http://localhost:8082/BookProduct/bookservice/book
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bookRequest>
+    <purchasePrice>12.99</purchasePrice>
+    <sellingPrice>24.99</sellingPrice>
+    <title>A Paint</title>
+    <isbn>oprdnkln22</isbn>
+    <publisher>Mcgraw hill</publisher>
+    <author>Bill Maher</author>
+    <edition>2th</edition>
+    <partnerID>PA45453</partnerID>
+</bookRequest>
+```
+- DELETE Book URI: http://localhost:8082/BookProduct/bookservice/book/{productID}
+
+### Smartphone Endpoints
+- GET Smartphone URI: 
