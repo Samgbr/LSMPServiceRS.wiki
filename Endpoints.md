@@ -143,6 +143,7 @@
 - DELETE Product Inventory URI: http://localhost:8082/ProductInventory/productinventoryservice/productinventory/{productID}
 
 ## Product Endpoints
+All Partner products are also added here. Check the XML file below, it has partnerID, if it is partner product. If not this will be null. 
 ### Book Endpoints
 - GET Book URI: http://localhost:8082/BookProduct/bookservice/book/{productID}
 - GET All Books URI: http://localhost:8082/BookProduct/bookservice/books
