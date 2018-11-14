@@ -30,31 +30,34 @@
 - POST and PUT Customer Profile URI: http://localhost:8082/Customer/shopperservice/shopper
 ```<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <customerRequest>
-    <loginID>Dam4572</loginID>
-    <firstName>Dan</firstName>
-    <middleName>Peter</middleName>
-    <lastName>Yoda</lastName>
-    <email>dp@gmail.com</email>
+	<profileID>SH66668</profileID>
+    <loginID>Dam4573</loginID>
+    <firstName>Daniii</firstName>
+    <middleName>Peteruuu</middleName>
+    <lastName>Yodeeeea</lastName>
+    <email>dp777@gmail.com</email>
     <shopperType>prime</shopperType>
     <addresses>
-        <addressID>AD78984</addressID>
+        <addressID>AD78990</addressID>
         <city>Chicago</city>
-        <shopperProfileID>SH45451</shopperProfileID>
+        <shopperProfileID>SH66668</shopperProfileID>
         <state>IL</state>
         <street>Clark st.</street>
-        <zipcode>60600</zipcode>
+        <zipcode>60603</zipcode>
     </addresses>
     <phones>
-        <phoneID>PH78981</phoneID>
-        <phoneNumber>3127339977</phoneNumber>
+        <phoneID>PH78988</phoneID>
+        <shopperProfileID>SH66668</shopperProfileID>
+        <phoneNumber>3127009977</phoneNumber>
         <type>mobile</type>
     </phones>
     <bills>
-        <billID>BI78984</billID>
-        <creditCardNumber>1245565678981414</creditCardNumber>
-        <cvv>123</cvv>
-        <expiryMonth>10</expiryMonth>
-        <expiryYear>21</expiryYear>
+        <billID>BI78989</billID>
+        <creditCardNumber>1999965678981414</creditCardNumber>
+        <cvv>337</cvv>
+        <expiryMonth>09</expiryMonth>
+        <expiryYear>22</expiryYear>
+        <shopperProfileID>SH66668</shopperProfileID>
     </bills>
 </customerRequest>
 ```
