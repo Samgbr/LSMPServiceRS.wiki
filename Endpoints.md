@@ -30,7 +30,6 @@
 - POST and PUT Customer Profile URI: http://localhost:8082/Customer/shopperservice/shopper
 ```<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <customerRequest>
-	<profileID>SH66668</profileID>
     <loginID>Dam4573</loginID>
     <firstName>Daniii</firstName>
     <middleName>Peteruuu</middleName>
@@ -38,7 +37,6 @@
     <email>dp777@gmail.com</email>
     <shopperType>prime</shopperType>
     <addresses>
-        <addressID>AD78990</addressID>
         <city>Chicago</city>
         <shopperProfileID>SH66668</shopperProfileID>
         <state>IL</state>
@@ -46,13 +44,11 @@
         <zipcode>60603</zipcode>
     </addresses>
     <phones>
-        <phoneID>PH78988</phoneID>
         <shopperProfileID>SH66668</shopperProfileID>
         <phoneNumber>3127009977</phoneNumber>
         <type>mobile</type>
     </phones>
     <bills>
-        <billID>BI78989</billID>
         <creditCardNumber>1999965678981414</creditCardNumber>
         <cvv>337</cvv>
         <expiryMonth>09</expiryMonth>
@@ -69,7 +65,6 @@
 - PUT and POST URI: http://localhost:8082/Partner/partnerservice/partner
 ```
 <partnerRequest>
-    	<profileID>PA45453</profileID>
         <loginID>per34</loginID>
         <firstName>Uddff</firstName>
         <middleName>ioip</middleName>
@@ -79,7 +74,6 @@
         <sellerLevel>Level 2</sellerLevel>
         <sellerName>ZXSD CO.</sellerName>
         <addresses>
-            <addressID>AD78988</addressID>
             <city>New Jeresy</city>
             <partnerProfileID>PA45453</partnerProfileID>
             <state>NJ</state>
@@ -87,7 +81,6 @@
             <zipcode>60500</zipcode>
         </addresses>
         <addresses>
-            <addressID>AD78989</addressID>
             <city>Librty Ville</city>
             <partnerProfileID>PA45453</partnerProfileID>
             <state>IL</state>
@@ -95,13 +88,11 @@
             <zipcode>60670</zipcode>
         </addresses>
         <phones>
-            <phoneID>PH78987</phoneID>
             <phoneNumber>3127889900</phoneNumber>
             <type>mobile</type>
             <partnerProfileID>PA45453</partnerProfileID>
         </phones>
         <billingsInfo>
-            <billID>BI78988</billID>
             <creditCardNumber>2875565644481417</creditCardNumber>
             <cvv>732</cvv>
             <expiryMonth>10</expiryMonth>
