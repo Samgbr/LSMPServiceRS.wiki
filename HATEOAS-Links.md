@@ -50,4 +50,13 @@ private void setLinks(CustomerRepresentation customerRepresentation) {
 		customerRepresentation.setLinks(updatecustomer,deletecustomer);
 	}
 ```
-
+5. Partner link
+```
+private void setLinks(PartnerRepresentation partnerRepresentation) {
+		Link updatepartner = new Link("updatepartner", 
+				"http://localhost:8082/Partner/partnerservice/partner" ,"application/json");
+		Link deletepartner = new Link("deletepartner", 
+				" http://localhost:8082/Partner/partnerservice/partner/"+ partnerRepresentation.getProfileID() ,"application/json");
+		partnerRepresentation.setLinks(updatepartner,deletepartner);
+	}
+```
