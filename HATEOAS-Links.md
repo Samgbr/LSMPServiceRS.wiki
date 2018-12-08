@@ -40,4 +40,14 @@ private void setLinks(OrderRepresentation orderRepresentation) {
 		orderRepresentation.setLinks(payment,cancel);
 	}
 ```
+4. Customer link
+```
+private void setLinks(CustomerRepresentation customerRepresentation) {
+		Link updatecustomer = new Link("updatecustomer", 
+				"http://localhost:8082/Customer/shopperservice/shopper" ,"application/json");
+		Link deletecustomer = new Link("deletecustomer", 
+				"http://localhost:8082/Customer/shopperservice/shopper/"+ customerRepresentation.getProfileID() ,"application/json");
+		customerRepresentation.setLinks(updatecustomer,deletecustomer);
+	}
+```
 
