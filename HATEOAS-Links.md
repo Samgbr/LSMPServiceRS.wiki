@@ -1,8 +1,7 @@
 Here are the HATEOAS links.
 1. Get Book links
 
-"""
-private void setLinks(BookRepresentation bookRepresentation) {
+"""private void setLinks(BookRepresentation bookRepresentation) {
 		
 		// Set up the activities that can be performed on orders
 		Link check = new Link("check", 
