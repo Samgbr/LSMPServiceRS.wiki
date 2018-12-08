@@ -18,3 +18,13 @@ Here are the HATEOAS links.
 		bookRepresentation.setLinks(check,reviews,createreview,updatebook,deletebook);
 	}
 """
+2. Inventory Link
+"""
+private void setLinks(ProductInventoryRepresentation productInventoryRepresentation) {
+		// Set up the activities that can be performed on orders
+		Link buy = new Link("buy", 
+			"http://localhost:8082/Order/orderservice/order" ,"application/xml");
+				
+		productInventoryRepresentation.setLinks(buy);
+	}
+"""
