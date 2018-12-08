@@ -1,5 +1,5 @@
 Here are the HATEOAS links.
-Get Book link.
+1. Get Book links
 
 """
 private void setLinks(BookRepresentation bookRepresentation) {
